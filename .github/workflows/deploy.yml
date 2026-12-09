@@ -39,10 +39,10 @@ jobs:
             cd /home/ubuntu/ponnusamy
 
             # Rebuild frontend (VITE_API_URL comes from .env.production build arg)
-            docker compose -f docker-compose.http.yml --env-file .env.production up -d --build frontend
+            docker compose -f docker-compose.yml --env-file .env.production up -d --build frontend
 
             # Restart nginx so upstream DNS picks up the new container
-            docker compose -f docker-compose.http.yml --env-file .env.production restart nginx
+            docker compose -f docker-compose.yml --env-file .env.production restart nginx
 
             docker image prune -f
-            docker compose -f docker-compose.http.yml --env-file .env.production ps
+            docker compose -f docker-compose.yml --env-file .env.production ps
