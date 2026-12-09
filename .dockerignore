@@ -1,0 +1,13 @@
+node_modules
+dist
+.vite
+.git
+.gitignore
+.env
+.env.*
+*.log
+test_login.js
+test_login.mjs
+test_auth.mjs
+test_auth_simple.mjs
+test_login_flow.mjs
