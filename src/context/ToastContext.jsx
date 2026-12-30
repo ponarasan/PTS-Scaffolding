@@ -25,7 +25,14 @@ export function ToastProvider({ children }) {
     [dismiss],
   )
 
-  const value = useMemo(() => ({ notify, dismiss, toasts }), [notify, dismiss, toasts])
+  const success = useCallback((message) => notify(message, 'success'), [notify])
+  const error = useCallback((message) => notify(message, 'error'), [notify])
+  const info = useCallback((message) => notify(message, 'info'), [notify])
+
+  const value = useMemo(
+    () => ({ notify, success, error, info, dismiss, toasts }),
+    [notify, success, error, info, dismiss, toasts],
+  )
 
   return (
     <ToastContext.Provider value={value}>

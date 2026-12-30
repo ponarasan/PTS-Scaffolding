@@ -246,7 +246,7 @@ export function Modal({
         aria-modal="true"
         aria-labelledby="modal-title"
         className={cn(
-          'w-full overflow-hidden bg-white rounded-card-lg shadow-xl border border-charcoal-200 animate-fade-in',
+          'relative z-10 w-full overflow-hidden bg-white rounded-card-lg shadow-xl border border-charcoal-200 animate-fade-in',
           widths[size],
         )}
         style={{ maxHeight: '90vh' }}
